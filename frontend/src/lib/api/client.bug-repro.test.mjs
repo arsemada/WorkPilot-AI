@@ -42,3 +42,4 @@ test("apiRequest throws ApiError when the HTTP response is not ok", async () => 
     `expected ApiError { status: 500, message: "Nope", details: { email: "bad" } }, but apiRequest resolved with ${JSON.stringify(resolved)}`,
   );
 });
+
