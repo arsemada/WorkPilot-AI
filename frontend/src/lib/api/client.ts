@@ -113,7 +113,7 @@ export async function apiRequest<T>(path: string, options: RequestOptions = {}):
     unauthorizedHandler?.();
   }
 
-  if (response.ok) {
+  if (!response.ok) {
     throw await readError(response);
   }
 
